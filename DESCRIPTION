@@ -1,0 +1,32 @@
+Package: iopsychology
+Title: Industrial-Organizational Psychology Tools
+Version: 0.1.0
+Authors@R: c(
+    person("Anonymous", "Author", role = c("aut", "cre"), email = "anonymous@example.com")
+    )
+Description: Tools for industrial-organizational psychology analyses,
+    including predictive bias assessment using the Cleary regression
+    approach, Gulliksen-Wilks tests, related diagnostics, and Monte Carlo
+    data simulation for differential prediction research.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports:
+    broom,
+    car,
+    DescTools,
+    dplyr,
+    e1071,
+    effsize,
+    ggplot2,
+    grDevices,
+    lm.beta,
+    lmtest,
+    readr,
+    stats,
+    tibble,
+    tidyr
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
